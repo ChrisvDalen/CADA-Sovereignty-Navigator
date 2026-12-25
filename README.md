@@ -58,7 +58,7 @@ SHA-256-hash opgeslagen.
 ## Architectuur
 
 ```
-backend/    Spring Boot 4.1 (Java 25) REST API + H2-persistentie
+backend/    Spring Boot 4.2 (Java 25) REST API + H2-persistentie
 frontend/   Angular 22 (standalone components, signals) + Tailwind CSS 4
 ```
 
